@@ -1,0 +1,15 @@
+{
+  "name": "CouchAudio",
+  "author": "8ctet",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "audio",
+      "bluetooth",
+      "headphones"
+    ],
+    "description": "Play your Steam Deck's sound on two Bluetooth headphones at once. Movie mode keeps every headset in sync with the picture; Game mode keeps latency as low as possible.",
+    "image": "https://raw.githubusercontent.com/8ctet/decky-couchaudio/main/assets/couchaudio.jpg"
+  }
+}
